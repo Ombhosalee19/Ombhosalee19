@@ -112,7 +112,7 @@ om = {
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ombhosalee19-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ombhosalee19)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Ombhosalee19@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Ombhosale2111@gmail.com)
 
 </div>
 
