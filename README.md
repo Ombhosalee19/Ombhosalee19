@@ -76,6 +76,12 @@ om = {
 
 ---
 
+## 📜 Certifications
+
+- 🏆 **[Claude Code in Action](https://verify.skilljar.com/c/rhvuxdndvnba)** — *Anthropic*
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
